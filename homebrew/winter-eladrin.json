@@ -1,0 +1,118 @@
+{
+  "key": "homebrew_winter-eladrin",
+  "name": "Winter Eladrin",
+  "document": {
+    "name": "Homebrew",
+    "key": "homebrew"
+  },
+  "type": {
+    "name": "Fey",
+    "key": "fey"
+  },
+  "size": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "challenge_rating": 10.0,
+  "proficiency_bonus": 4,
+  "speed": {
+    "walk": 30,
+    "unit": "feet"
+  },
+  "alignment": "chaotic neutral",
+  "armor_class": 19,
+  "armor_detail": "natural armor",
+  "hit_points": 165,
+  "hit_dice": "22d8 + 66",
+  "ability_scores": {
+    "strength": 11,
+    "dexterity": 16,
+    "constitution": 16,
+    "intelligence": 18,
+    "wisdom": 17,
+    "charisma": 13
+  },
+  "modifiers": {
+    "strength": 0,
+    "dexterity": 3,
+    "constitution": 3,
+    "intelligence": 4,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "initiative_bonus": 3,
+  "saving_throws": {
+    "strength": 0,
+    "dexterity": 3,
+    "constitution": 3,
+    "intelligence": 4,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "skill_bonuses": {},
+  "passive_perception": 13,
+  "darkvision_range": 60,
+  "resistances_and_immunities": {
+    "damage_immunities_display": "",
+    "damage_resistances_display": "cold",
+    "damage_vulnerabilities_display": "",
+    "condition_immunities_display": ""
+  },
+  "actions": [
+    {
+      "name": "Multiattack",
+      "desc": "The eladrin makes two Longsword or Longbow attacks. It can replace one attack with a use of Spellcasting.",
+      "action_type": "ACTION",
+      "order_in_statblock": 0,
+      "usage_limits": null
+    },
+    {
+      "name": "Longsword",
+      "desc": "Melee Attack Roll: +4, reach 5 ft. 4 (1d8) Slashing damage, or 5 (1d10) Slashing damage if used with two hands, plus 13 (3d8) Cold damage.",
+      "action_type": "ACTION",
+      "order_in_statblock": 1,
+      "usage_limits": null
+    },
+    {
+      "name": "Longbow",
+      "desc": "Ranged Attack Roll: +7, range 150/600 ft. 7 (1d8 + 3) Piercing damage plus 13 (3d8) Cold damage.",
+      "action_type": "ACTION",
+      "order_in_statblock": 2,
+      "usage_limits": null
+    },
+    {
+      "name": "Spellcasting",
+      "desc": "The eladrin casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 16):\n- **At Will:** Fog Cloud, Gust of Wind, Sleet Storm",
+      "action_type": "ACTION",
+      "order_in_statblock": 3,
+      "usage_limits": null
+    },
+    {
+      "name": "Fey Step",
+      "desc": "The eladrin teleports, along with any equipment it is wearing or carrying, up to 30 feet to an unoccupied space it can see.",
+      "action_type": "BONUS_ACTION",
+      "order_in_statblock": 4,
+      "usage_limits": {
+        "type": "RECHARGE_ON_ROLL",
+        "param": 4
+      }
+    },
+    {
+      "name": "Frigid Rebuke",
+      "desc": "Constitution Saving Throw: DC 16, one creature the eladrin can see within 60 feet that damaged it. Failure: 11 (2d10) Cold damage.",
+      "action_type": "REACTION",
+      "order_in_statblock": 5,
+      "usage_limits": null
+    }
+  ],
+  "traits": [
+    {
+      "name": "Magic Resistance",
+      "desc": "The eladrin has Advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Sorrowful Presence",
+      "desc": "Any non-eladrin creature that starts its turn within 60 feet of the eladrin must make a DC 13 Wisdom saving throw. On a failed save, the creature has the Charmed condition for 1 minute. While Charmed in this way, the creature has Disadvantage on ability checks and saving throws. The Charmed creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to any eladrin's Sorrowful Presence for the next 24 hours. Whenever the eladrin deals damage to the Charmed creature, the Charmed creature can repeat the saving throw, ending the effect on itself on a success."
+    }
+  ]
+}
