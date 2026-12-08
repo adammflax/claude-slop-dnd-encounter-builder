@@ -1,0 +1,62 @@
+{
+  "key": "homebrew_frostwind-virago",
+  "name": "Frostwind Virago",
+  "document": { "name": "Homebrew", "key": "homebrew" },
+  "type": { "name": "Fey", "key": "fey" },
+  "size": { "name": "Medium", "key": "medium" },
+  "challenge_rating": 7.0,
+  "proficiency_bonus": 3,
+  "speed": { "walk": 30, "fly": 60, "swim": 20, "hover": true, "unit": "feet" },
+  "alignment": "neutral evil",
+  "armor_class": 17,
+  "armor_detail": "natural armor",
+  "hit_points": 190,
+  "hit_dice": "20d8 + 100",
+  "ability_scores": { "strength": 17, "dexterity": 22, "constitution": 20, "intelligence": 16, "wisdom": 17, "charisma": 20 },
+  "modifiers": { "strength": 3, "dexterity": 6, "constitution": 5, "intelligence": 3, "wisdom": 3, "charisma": 5 },
+  "initiative_bonus": 6,
+  "saving_throws": { "strength": 3, "dexterity": 9, "constitution": 5, "intelligence": 3, "wisdom": 6, "charisma": 8 },
+  "skill_bonuses": { "nature": 4, "perception": 4, "stealth": 6, "survival": 4 },
+  "passive_perception": 14,
+  "darkvision_range": 60,
+  "resistances_and_immunities": {
+    "damage_immunities_display": "cold",
+    "damage_resistances_display": "bludgeoning, piercing, and slashing from nonmagical attacks",
+    "damage_vulnerabilities_display": "",
+    "condition_immunities_display": "charmed"
+  },
+  "actions": [
+    {
+      "name": "Multiattack",
+      "desc": "The virago makes two Frostbite Touch attacks.",
+      "action_type": "ACTION", "order_in_statblock": 0, "usage_limits": null
+    },
+    {
+      "name": "Frostbite Touch",
+      "desc": "Melee Attack Roll: +6, reach 5 ft. 15 (3d8 + 3) Cold damage, and the target's Speed is reduced by 10 feet until the start of the virago's next turn.",
+      "action_type": "ACTION", "order_in_statblock": 1, "usage_limits": null
+    },
+    {
+      "name": "Captivating Call",
+      "desc": "The virago sings an icy cold song of comfort. Wisdom Saving Throw: DC 18, each Humanoid and Giant in a 300-foot Emanation originating from the virago when the song starts. Failure: The target has the Charmed condition until the song ends and repeats the save at the end of each of its turns, ending the effect on a success. While Charmed, the target can only take the Dodge action and must use its movement on each of its turns to move its full Speed toward the virago. The creature can repeat the save if it takes damage. Success: The creature is immune to the Captivating Call of all frostwind viragos for 24 hours. Frostwind viragos can't be affected by each other's Captivating Call.",
+      "action_type": "ACTION", "order_in_statblock": 2, "usage_limits": null
+    },
+    {
+      "name": "Winter's Kiss",
+      "desc": "The virago drains the strength of living beings that stoke its ire. Constitution Saving Throw: DC 18, one creature within 5 feet of the virago that has the Unconscious condition or is under the effect of Slow from Mind Freeze Aura. Failure: 6 (2d8) Cold damage, and the target suffers 1 level of Exhaustion.",
+      "action_type": "ACTION", "order_in_statblock": 3, "usage_limits": null
+    },
+    {
+      "name": "Icy Vortex",
+      "desc": "Dexterity Saving Throw: DC 18, each creature in a 30-foot Emanation originating from the virago. Failure: 15 (6d6) Cold damage and 15 (6d6) Piercing damage. Success: Half damage.",
+      "action_type": "ACTION", "order_in_statblock": 4,
+      "usage_limits": { "type": "RECHARGE_ON_ROLL", "param": 5 }
+    }
+  ],
+  "traits": [
+    { "name": "Magic Resistance", "desc": "The virago has Advantage on saving throws against spells and other magical effects." },
+    { "name": "Control Weather (1/Day)", "desc": "The virago can cast Control Weather, requiring no Material components and using Charisma as the spellcasting ability." },
+    { "name": "Ice Walk", "desc": "The virago can move across and climb icy surfaces without needing to make an ability check, and difficult terrain composed of ice or snow doesn't cost it extra movement." },
+    { "name": "Mind Freeze Aura", "desc": "The virago embodies the merciless nature of winter to such an extent that it penetrates the minds of creatures near her. At the start of her turn, all creatures within a 10-foot radius must make a DC 18 Wisdom saving throw or be under the effects of the Slow spell until the end of her next turn. Constructs and Undead are immune to this aura. The virago may voluntarily suppress this aura or enable it at will." }
+  ]
+}
