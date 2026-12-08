@@ -1,0 +1,50 @@
+{
+  "key": "homebrew_icewind-kobold",
+  "name": "Icewind Kobold",
+  "document": { "name": "Homebrew", "key": "homebrew" },
+  "type": { "name": "Humanoid", "key": "humanoid" },
+  "size": { "name": "Small", "key": "small" },
+  "challenge_rating": 0.125,
+  "proficiency_bonus": 2,
+  "speed": { "walk": 30, "climb": 20, "unit": "feet" },
+  "alignment": "any alignment",
+  "armor_class": 14,
+  "armor_detail": "hide armor",
+  "hit_points": 9,
+  "hit_dice": "2d6 + 2",
+  "ability_scores": { "strength": 7, "dexterity": 15, "constitution": 12, "intelligence": 8, "wisdom": 8, "charisma": 8 },
+  "modifiers": { "strength": -2, "dexterity": 2, "constitution": 1, "intelligence": -1, "wisdom": -1, "charisma": -1 },
+  "initiative_bonus": 2,
+  "saving_throws": { "strength": -2, "dexterity": 4, "constitution": 3, "intelligence": -1, "wisdom": -1, "charisma": -1 },
+  "skill_bonuses": { "perception": 1, "stealth": 4, "survival": 1 },
+  "passive_perception": 11,
+  "darkvision_range": 60,
+  "resistances_and_immunities": {
+    "damage_immunities_display": "",
+    "damage_resistances_display": "",
+    "damage_vulnerabilities_display": "",
+    "condition_immunities_display": ""
+  },
+  "actions": [
+    {
+      "name": "Dagger",
+      "desc": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60 ft. 4 (1d4 + 2) Piercing damage.",
+      "action_type": "ACTION", "order_in_statblock": 0, "usage_limits": null
+    },
+    {
+      "name": "Javelin",
+      "desc": "Melee or Ranged Attack Roll: +0, reach 5 ft. or range 30/120 ft. 1 (1d6 - 2) Piercing damage.",
+      "action_type": "ACTION", "order_in_statblock": 1, "usage_limits": null
+    }
+  ],
+  "traits": [
+    {
+      "name": "Pack Tactics",
+      "desc": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+    },
+    {
+      "name": "Sunlight Sensitivity",
+      "desc": "While in sunlight, the kobold has Disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+    }
+  ]
+}
