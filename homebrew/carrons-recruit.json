@@ -1,0 +1,103 @@
+{
+  "key": "homebrew_carrons-recruit",
+  "name": "Carron's Recruit",
+  "document": {
+    "name": "Homebrew",
+    "key": "homebrew"
+  },
+  "type": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "size": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "challenge_rating": 4.0,
+  "proficiency_bonus": 2,
+  "speed": {
+    "walk": 40,
+    "unit": "feet"
+  },
+  "alignment": "",
+  "armor_class": 16,
+  "armor_detail": "leather",
+  "hit_points": 31,
+  "hit_dice": "4d8 + 13",
+  "ability_scores": {
+    "strength": 10,
+    "dexterity": 16,
+    "constitution": 14,
+    "intelligence": 12,
+    "wisdom": 18,
+    "charisma": 8
+  },
+  "modifiers": {
+    "strength": 0,
+    "dexterity": 3,
+    "constitution": 2,
+    "intelligence": 1,
+    "wisdom": 4,
+    "charisma": -1
+  },
+  "initiative_bonus": 3,
+  "saving_throws": {
+    "strength": 0,
+    "dexterity": 3,
+    "constitution": 2,
+    "intelligence": 3,
+    "wisdom": 6,
+    "charisma": -1
+  },
+  "skill_bonuses": {},
+  "passive_perception": 16,
+  "resistances_and_immunities": {
+    "damage_immunities_display": "",
+    "damage_resistances_display": "",
+    "damage_vulnerabilities_display": "",
+    "condition_immunities_display": ""
+  },
+  "actions": [
+    {
+      "name": "Shillelagh",
+      "desc": "Melee Attack Roll: +6, reach 5 ft. 9 (1d8 + 4) Force damage.",
+      "action_type": "ACTION",
+      "order_in_statblock": 0,
+      "usage_limits": null
+    },
+    {
+      "name": "Starry Wisp",
+      "desc": "Ranged Attack Roll: +6, range 60 ft. 5 (1d8) Radiant damage.",
+      "action_type": "ACTION",
+      "order_in_statblock": 1,
+      "usage_limits": null
+    },
+    {
+      "name": "Bountiful Harvest",
+      "desc": "The druid can expend a use of Wild Shape to produce 5 Harvest Fruits of its choice, which last until consumed or the druid takes a Long Rest. They can be consumed by a creature as a Bonus Action.",
+      "action_type": "ACTION",
+      "order_in_statblock": 2,
+      "usage_limits": null
+    },
+    {
+      "name": "Wild Shape (2/Long Rest)",
+      "desc": "The druid can shapeshift into a CR 1/2 Beast. They retain their own Hit Points and Intelligence, Wisdom and Charisma, gain 4 Temporary Hit Points and can't cast spells.",
+      "action_type": "BONUS_ACTION",
+      "order_in_statblock": 3,
+      "usage_limits": null
+    },
+    {
+      "name": "Evergreen Resilience (1/Long Rest)",
+      "desc": "When the druid or an ally within 30 feet takes damage, it can summon a shield of vines to reduce the damage by 11 (1d10 + 5).",
+      "action_type": "REACTION",
+      "order_in_statblock": 4,
+      "usage_limits": null
+    }
+  ],
+  "traits": [
+    {
+      "name": "Spellcasting",
+      "desc": "The druid is a 2nd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). The druid has the following Druid spells prepared:\n- **Cantrips (at will):** Druidcraft, Shillelagh, Starry Wisp\n- **1st level (4 slots):** Absorb Elements, Cure Wounds, Entangle, Healing Word\n- **2nd level (3 slots):** Aid, Enhance Ability, Spike Growth\n- **3rd level (1 slot):** Mass Healing Word"
+    }
+  ]
+}
